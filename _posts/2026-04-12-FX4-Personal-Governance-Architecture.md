@@ -1,6 +1,7 @@
 ---
 title: "FX4: Personal Governance Architecture"
 date: 2026-04-12
+published: false
 categories: [electronics]
 tags: [C++, Vibe Code, AI, Systems Thinking, Humor]
 status: "Complete"

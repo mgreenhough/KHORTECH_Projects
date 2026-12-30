@@ -16,7 +16,7 @@ excerpt: "A brutally functional and lightweight, drag-and-drop project prioritis
 
 **Operational clarity without the bureaucracy.**
 
-KHORTECH's Project Tracker is a lightweight, highly visual project management tool built around a simple principle: your highest-priority work sits at the far left, and everything cascades rightward in order of operational importance. No Gantt charts, no burndown graphs, no quarterly planning dashboards — just a live stack of what matters right now, with tabs for different stacks, inline-editable tasks, tri-state progress tracking and due date visualisation cues.
+KHORTECH's Project Tracker is a lightweight, highly visual project management tool built around a simple principle: your highest-priority work sits at the far left, and everything cascades rightward in order of operational importance. No Gantt charts, no burndown graphs, no quarterly planning dashboards — just a live stack of what matters right now, with tabs for different stacks, inline-editable tasks, tri-state progress tracking, due date visualisation cues and live task timers.
 
 It was built to solve a specific problem: too many project management tools require more overhead than the projects themselves. This system strips away everything non-essential and optimises for speed, visibility, and low cognitive load.
 
@@ -43,6 +43,7 @@ The architecture splits cleanly across a React frontend and a Node.js backend, d
 - **Priority as position** — Horizontal order *is* priority. Leftmost is highest urgency. Reordering via drag-and-drop immediately rewrites priority.
 - **Tri-state checkboxes** — Tasks cycle through `PENDING → HOLD_POINT → COMPLETE`. The "Hold Point" state captures the reality of blocked or waiting work without marking it falsely complete.
 - **Urgency highlighting** — Due dates glow in three stages: neon red (≤7 days), neon orange (≤14 days), and subdued white (>14 days). Projects nearing deadline get bold, distinct card highlighting.
+- **Task Timers** — track time spent on individual steps with clock icon toggle, play/pause/reset controls, project total time display, and anti-forgot protection with periodic check-ins
 - **Unique overlap zoom** — Zooming doesn't scale text or cards; it adjusts horizontal overlap with a vertical cascade, letting you fit the entire stack on one screen or zoom in for detail. Clicking on a card regardless of zoom brings it to the front for visibility and editing.
 - **Zero-modality editing** — Every field is click-to-edit. No popups, no navigate-away screens, no confirmation dialogs. Enter confirms, Escape cancels, and auto-save debounces at 500ms.
 
